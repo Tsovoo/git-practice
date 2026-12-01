@@ -1,4 +1,4 @@
 # Git Practice
 
 ## Learning Goal
-I am learning Git.
+I am learning teamwork.
